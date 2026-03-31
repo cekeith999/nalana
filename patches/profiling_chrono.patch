@@ -1,0 +1,9 @@
+--- a/intern/cycles/util/profiling.cpp
++++ b/intern/cycles/util/profiling.cpp
+@@ -7,6 +7,8 @@
+ #include "util/foreach.h"
+ #include "util/set.h"
+
++#include <chrono>  // Required for std::chrono::system_clock — implicit inclusion via <thread> was removed in MSVC 14.44
++
+ CCL_NAMESPACE_BEGIN
